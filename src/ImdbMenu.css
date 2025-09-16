@@ -1,0 +1,110 @@
+/* ImdbMenu.css */
+
+/* Backdrop covers entire viewport */
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.6);
+  z-index: 999;
+}
+
+/* Overlay container */
+.imdb-menu-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 320px;
+  height: 100vh;
+  background-color: #1c1c1c;
+  color: white;
+  box-shadow: -3px 0 10px rgba(0,0,0,0.5);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1.5rem 2rem;
+  overflow-y: auto;
+}
+
+/* Menu header */
+.menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+/* IMDb logo */
+.imdb-logo {
+  height: 40px;
+  width: auto;
+  cursor: pointer;
+}
+
+/* Close button */
+.close-btn {
+  background: transparent;
+  border: none;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  transition: color 0.3s ease;
+}
+
+.close-btn:hover {
+  color: #f5c518;
+}
+
+/* Menu columns */
+.menu-columns {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Each column */
+.menu-column {
+  /* Add any additional styling if needed */
+}
+
+/* Headings */
+.menu-column h3 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #f5c518;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Lists */
+.menu-column ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+/* List items */
+.menu-column ul li {
+  margin-bottom: 0.6rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  color: white;
+}
+
+.menu-column ul li:hover {
+  color: #f5c518;
+}
+
+/* Responsive: smaller width on small screens */
+@media (max-width: 480px) {
+  .imdb-menu-overlay {
+    width: 100vw;
+  }
+}
